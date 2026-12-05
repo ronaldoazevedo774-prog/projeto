@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando o Sistema Solar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🪐 Explorando o Sistema Solar</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="planetas.html">Planetas</a>
+            <a href="curiosidades.html">Curiosidades</a>
+            <a href="painelinterativo.html">Painel interativo</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="painel">
+            <h2>Personalize o painel</h2>
+            <p class="descricao">
+                Use os controles abaixo. Eles mudam apenas o painel do planeta do dia.
+            </p>
+
+            <div class="controles">
+                <label for="corPainel">
+                    Cor de fundo do painel:
+                </label>
+                <select id="corPainel">
+                    <option value="#ffffff">Branco (inicial)</option>
+                    <option value="#cfe7ff">Azul claro</option>
+                    <option value="#233252">Azul escuro</option>
+                </select>
+                <button type="button" id="destacar">
+                    Destacar texto
+                </button>
+                <button type="button" id="restaurar">
+                    Restaurar
+                </button>
+            </div>
+
+            <div class="cartao" id="cartao">
+                <h3>Planeta do dia: Terra</h3>
+                <p>
+                    A Terra é o terceiro planeta a partir do Sol e o único
+                    com água líquida na superfície. Ela leva 365 dias para
+                    dar uma volta no Sol e 24 horas para girar em torno de si mesma.
+                </p>
+                <p>
+                    Cerca de 71% da superfície da Terra é coberta por água.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Projeto de Autoria Web — 2026
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

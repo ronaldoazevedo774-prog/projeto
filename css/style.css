@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(120deg, #19264e, #080d20 65%);
+    color: #dce3f2;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #080d20;
+    text-align: center;
+    padding: 23px 15px 17px;
+    border-bottom: 2px solid #ffb900;
+}
+
+header h1 {
+    color: #ffb900;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #dce3f2;
+    text-decoration: none;
+    border: 2px solid #ffb900;
+    border-radius: 25px;
+    padding: 11px 17px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffb900;
+    color: #080d20;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px 15px 65px;
+}
+
+.espaco {
+    background: linear-gradient(110deg, #253f91, #592b82);
+    text-align: center;
+    padding: 48px 25px 40px;
+    border-radius: 16px;
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.etiqueta {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background-color: #ffb900;
+    color: #080d20;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.espaco section {
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 38px;
+}
+
+.espaco p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.espaco button {
+    background-color: #ffb900;
+    border: none;
+    border-radius: 25px;
+    padding: 14px 21px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.espaco button:hover {
+    background-color: #e49f00;
+    transform: scale(1.04);
+}
+
+.espaco button a {
+    color: #080d20;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sobre {
+    line-height: 1.7;
+    overflow: auto;
+}
+
+.sobre h2,
+.numeros h2,
+.conteudos h2 {
+    color: #91bff0;
+    font-size: 19px;
+    margin: 22px 0;
+}
+
+.sobre p {
+    font-size: 16px;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+.sol {
+    float: left;
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 25px 15px 0;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.numeros {
+    clear: both;
+    margin-top: 25px;
+}
+
+.numeros h2 {
+    margin-bottom: 22px;
+}
+
+.cartoes {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cartoes .cartao {
+    background-color: #141e40;
+    border: 1px solid #293b75;
+    border-radius: 13px;
+    flex: 1 1 180px;
+    text-align: center;
+    padding: 22px 12px;
+    transition: 0.3s;
+}
+
+.cartoes .cartao:hover {
+    transform: translateY(-5px);
+    border-color: #ffb900;
+}
+
+.cartoes .cartao p:first-child {
+    color: #ffb900;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.cartoes .cartao p:last-child {
+    font-size: 16px;
+}
+
+.conteudos h2 {
+    margin-top: 22px;
+}
+
+.conteudos ul {
+    padding-left: 40px;
+    line-height: 1.7;
+}
+
+.conteudos li {
+    font-size: 16px;
+}
+
+.conteudos li a {
+    color: #ffca28;
+}
+
+.conteudos li a:hover {
+    color: white;
+}
+
+.painel h2 {
+    color: #ffb900;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.descricao {
+    font-size: 18px;
+    margin-bottom: 23px;
+    line-height: 1.5;
+}
+
+.controles {
+    background-color: #151e42;
+    padding: 17px 18px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.controles label {
+    font-size: 18px;
+}
+
+select {
+    padding: 11px 16px;
+    border: 2px solid #ffb900;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #f5f5f5;
+}
+
+button {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ffb900;
+    color: #080d20;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #e49f00;
+    transform: scale(1.04);
+}
+
+select:focus-visible,
+button:focus-visible,
+nav a:focus-visible {
+    outline: 3px solid #e34b59;
+    outline-offset: 3px;
+}
+
+.painel .cartao {
+    background-color: #ffffff;
+    color: #333333;
+    border: 3px solid #ffb900;
+    border-radius: 16px;
+    padding: 45px 23px;
+    font-size: 18px;
+    line-height: 1.6;
+    transition: 0.3s;
+}
+
+.painel .cartao h3 {
+    font-size: 1.22em;
+    margin-bottom: 26px;
+}
+
+.painel .cartao p {
+    margin-bottom: 18px;
+}
+
+.painel .cartao p:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    background-color: #080d20;
+    border-top: 2px solid #ffb900;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 16px;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e34b59;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 9px 12px;
+    }
+
+    main {
+        padding: 25px 15px 40px;
+    }
+
+    .espaco {
+        padding: 45px 18px 30px;
+    }
+
+    .espaco section {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .espaco p {
+        font-size: 14px;
+    }
+
+    .sol {
+        width: 110px;
+        height: 110px;
+        margin-right: 15px;
+    }
+
+    .sobre p {
+        font-size: 14px;
+    }
+
+    .cartoes {
+        gap: 10px;
+    }
+
+    .cartoes .cartao {
+        flex-basis: 130px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    .painel h2 {
+        font-size: 26px;
+    }
+
+    .descricao {
+        font-size: 16px;
+    }
+
+    .controles {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .controles label {
+        font-size: 16px;
+    }
+
+    .controles select,
+    .controles button {
+        width: 100%;
+    }
+
+    .painel .cartao {
+        padding: 30px 18px;
+    }
+}
